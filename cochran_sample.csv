@@ -1,0 +1,386 @@
+sentence1,sentence2,score,split
+The cat is attacking a corn husk broom.,Grey and white cat sitting in bathroom sink.,0.16,train
+"""The grass family is one of the most widely distributed and abundant groups of plants on Earth.","As noted on the Wiki page, grass seed was imported to the new world to improve pasturage for livestock.",0.28,validation
+A spokeswoman at Strong Memorial Hospital said Doud was in satisfactory condition Tuesday night.,A spokesman at Strong Memorial Hospital said Doud was under evaluation Tuesday evening in the emergency room.,0.6,train
+"Nepal earthquake death toll surpasses 7,000","Death toll in Nepal earthquake tops 8,000",0.6,train
+The man is pushing the van.,The woman is singing.,0.0,train
+New Zealand set to legalise gay marriage,New Zealand votes to legalise same-sex marriage,0.92,test
+"Man, 19, quizzed over teen murder",Man quizzed over Megan-Leigh murder,0.76,train
+Japan falls silent to mark 311 tragedy,Japan thanks Taiwan for quake aid,0.08,validation
+A chimp is kicking a target.,A woman is putting oil into a skillet.,0.0,test
+Two people sitting at a table at a restaurant.,A group of people sitting around a table on a porch.,0.2,train
+"The Dow Jones Industrial Average fell 98.32, or about 1.1 percent, to 9011.53.","The Dow Jones industrial average finished the day down 98.32 points at 9,011.53.",0.68,train
+Pope Francis condemns global indifference to suffering,Pope Francis commemorates dead migrants at Lampedusa,0.28,train
+"Women who eat potatoes and other tuberous vegetables during pregnancy may be at risk of triggering type 1 diabetes in their children, Melbourne researchers believe.",Australian researchers believe they have found a trigger of type 1 diabetes in children - their mothers eating potatoes and other tuberous vegetables during pregnancy.,0.85,train
+"""These despicable acts were committed by killers whose only faith is hate,"" Bush said, adding that the United States will find the killers.",These despicable acts were committed by killers whose only faith is hate and the United States will find the killers and they will learn the meaning of American justice.,0.7,test
+What isn't how what was sold?,"It's not how it was sold, gb.",0.32,train
+25 bodies found at raided Algerian gas plant,25 more bodies found at Algerian gas plant,0.88,test
+The mother also alleged in the lawsuit that she was sexually assaulted by one of the guards.,The mother also contended that she was sexually assaulted by one of the guards during the 1998 confrontation.,0.8,train
+7 killed in attacks in Iraq,16 killed in series of attacks in Iraq,0.6,train
+A longed-haired cat with it's eyes closed.,A close up of a cat with its eyes closed.,0.72,train
+There are a few things you can do: ,There are a few minimally-effective things you can do at the personal level.,0.6,test
+A man is pressing microwave buttons.,A man turns on the microwave.,0.55,validation
+Do you notice the nonsensical things you are saying?,"And to be fair, do you notice the nonsensical things you are saying?",0.91,train
+"Still, he said, ""I'm absolutely confident we're going to have a bill.""","""I'm absolutely confident we're going to have a bill,"" Frist, R-Tenn., said Thursday.",0.6,validation
+A baby rhino is walking around his pen with his mother.,A baby rhino is following an adult rhino.,0.68,validation
+"You mean, you believe the word of the Mainstream Media?","You mean, you believe the word of the SpringHallConvert?",0.36,train
+Colourful support at World Cup in Brazil,Merkel to attend World Cup final,0.24,train
+Obama Struggles to Soothe Saudi Fears As Iran Talks Resume,Myanmar Struggles to Finalize Voter Lists for Sunday Polls,0.0,test
+Ryanair reports record profits but warns growth likely to slow this year,Stansted: Ryanair reports 13% rise in annual profits but warns of slower growth this year,0.68,train
+A line of scooters are parking in the middle of a street.,A line of motor bikes are parked in the middle of a street.,0.88,test
+Two men wearing bike helmets.,Two men stand with their bicycles outside a shop.,0.32,train
+Israel approves release of first group of Palestinian prisoners ahead of peace talks,Syrian opposition confirms participation in peace talks,0.2,train
+"It depends on what you want to do next, and where you want to do it.","They can, but the way to do it depends on what you have available.",0.2,test
+South Korea Says North Fired Missiles,North Korea launches short-range missiles,0.44,train
+switzerland's trade and diplomatic relations with iran have been criticized in recent months after foreign minister micheline calmy-rey traveled to tehran in march 2008 to sign a deal with iran's state gas firm. ,switzerland's trade and diplomatic relations with the islamic republic have been criticized in recent months after foreign minister micheline calmy-rey traveled to tehran in march 2008 to sign a gas deal.,0.76,train
+A red truck spins their tires while a black one leaves the frame.,Red truck spinning tires and emitting smoke from behind.,0.64,train
+A woman is riding a horse.,A woman is riding a donkey.,0.56,train
+Cats (and all animals in general) do not understand the concepts of order or tidiness.,They don't intend to leave those items around the house or untidy the house.,0.36,validation
+Revenue rose to $616.5 million from $610.6 million a year earlier.,"Revenue was up a tad, from $610.6 million to $616.5 million.",0.88,validation
+Obama mourns death of icon Nelson Mandela,"South Africans mourn, celebrate Mandela",0.36,train
+They also found shortness was associated with a family history of hearing loss.,Shortness was found twice as often in those with hearing loss.,0.68,train
+This year the Audubon Society once again hosts its annual Christmas Bird Count.,"It's the National Audubon Society's annual Christmas Bird Count, now in its 104th season.",0.7,train
+Coroner: Whitney Houston died in bathtub,Coroner confirms Whitney Houston found in bathtub,0.9,test
+cyber attacks are considered a growing threat to military and civilian computer networks. ,nato considers cyber attacks a growing threat to military and civilian computer networks.,0.88,train
+A person is riding a motorcyle.,A person is chopping an onion.,0.08,test
+US offers US$10 mil. for Pakistan militant,US offers $10 million for Pakistani militant chief,0.76,train
+The man is mixing whipping cream.,The man is holding a skunk.,0.0,test
+And I'm your friend Mitt.,Your good friend Mitt.,0.8,train
+A black and white photo of an old train station.,A black and white photo of a motorcycle laying on the ground.,0.04,train
+Dhawan smashes India to big win over South Africa,Dhawan ton sets up India Trophy win over South Africa,0.84,test
+"These are interesting studies, but the bottom line is: yes, environment affects cognitive abilities.","I'm not sure what you mean by cognitive capacity, but I absolutely believe that language shapes the way we think.",0.32,validation
+"This integrates with Rational PurifyPlus and allows developers to work in supported versions of Java, Visual C# and Visual Basic .NET.","IBM said the Rational products were also integrated with Rational PurifyPlus, which allows developers to work in Java, Visual C# and VisualBasic .Net.",0.7,validation
+A person driving a cart pulled by a bicycle.,A man wearing a dust mask riding a three wheeled bicycle.,0.24,test
+Stock index futures point to lower start,Stock index futures signal early losses,0.88,train
+Presumably the decision of drivers to slow down in response to work zone signage is influenced by many factors.,"This short talk deals with issues of ""cheating slightly"" :Dan Ariely: Our buggy moral code.",0.0,validation
+Middle East: Israel: Hamas Leader Convicted,Middle East: Iraq: 17 Prisoners Escape in Kirkuk,0.16,train
+Colorado shooting suspect was in therapy,Lawyers: Colo. shooting suspect is mentally ill,0.84,validation
+A man is running on the road.,A panda dog is running on the road.,0.33,train
+According to Shia Muslims specially Iran state and Hezbollah a country called Israel does not exist.,"As with the definition of Palestine, the definition of Israel varies depending on whom you ask.",0.64,validation
+"As a result, Murphy sought to substitute Strier's sister, Ethel Celnik, as the trustee.","Murphy said Strier's sister, Ethel Celnik, was in the courtroom at the time, but Strier was not.",0.35,train
+Chinese stocks fall after RRR cut - May 14,Chinese stocks gain at midday Monday,0.4,train
+A young man is singing and playing the piano.,The man is writing a letter.,0.04,train
+Mob kills man for burning Quran,Pakistani Mob Kills Man 'for Burning Koran',0.8,train
+A man is fishing.,A man is exercising.,0.1,train
+"Both of our children slept in a portable pen for at least their first year, and there were no problems.",Yours looks like the one we used for my kids (same brand and everything).,0.28,validation
+"""I am proud that I stood against Richard Nixon, not with him,"" Kerry said.","""I marched in the streets against Richard Nixon and the Vietnam War,"" she said.",0.48,train
+Top Asian News at 4:00 p.m. GMT,Top Asian News 8:39 a.m. GMT,0.6,train
+N Korea postpones family reunions,North Korea postpones war-torn family unions,0.76,test
+Iran nuke talks begin amid hopes of progress,Iran nuclear talks start in Geneva,0.6,train
+two dogs running in the snow,A dog laying in the snow.,0.44,validation
+Saudi Women To Protest Against Driving Ban,Saudi women drive in protest with little problem,0.4,train
+A car backs out of a space.,A car is backing out of a blocked lane.,0.6,train
+Two people sailing a small white sail boat.,Couple sailing in a small sailboat.,0.84,train
+The woman is pencilling on eye shadow.,The girl is using an eye pencil on her eyelid.,0.56,train
+Obama to announce gun control plans Wednesday,Obama to set out gun control plans,0.72,train
+"Dick was an idea guy and a people guy, not a science guy.",Most of Philip K Dick's works aren't hard Sci-Fi in the least.,0.28,validation
+A man is placing meat in a bag.,A man is drivong a car.,0.1,train
+A boat with four sails is sailing on water.,Sail boat sailing on the water.,0.72,train
+A man chases a dog trying to pass the barrier to enter a play area.,A man follows his black and white dog as it takes on an obstacle course.,0.44,train
+"U.S. bans carry-on liquids, gels on flights to Russia",US bans carry-on liquids on direct flights to Russia,0.88,train
+A black and wood colored dining room set in a small apartment.,Black and brown table in living room setting.,0.64,validation
+"US Military Aircraft Hit in S. Sudan, 4 Wounded",US military aircraft shot at during evacuation mission in South Sudan,0.64,validation
+A very retro living room with a television in it.,A grey cat lying on a wooden table.,0.0,test
+Three men are doing same dance in the street.,Three shirtless men are dancing in the street.,0.76,test
+Russian Prime Minister On Second Day Of Crimea Visit,Russia warns against setting preconditions for Syria,0.16,train
+A woman is chopping an onion.,A woman is slicing partially into half of an onion.,0.64,train
+"Tail wagging, Abbey trotted on stage with Conway before a crowd of more than 10,000 attendees at PeopleSoft's annual customer conference at the Anaheim Convention Center.","On Monday, Abbey trotted on stage, tail wagging, with Conway before a crowd of 10,000 attendees at PeopleSoft's annual customer conference.",0.8,validation
+"Israelis, Palestinians resume talks in US","Israelis, Palestinians begin talks",0.76,train
+Lord Palumbo offers hope for a relationship with his son James,Oscar Pistorius sent for mental evaluation: what will it mean?,0.04,test
+New video shows US police officers beating mentally-ill man,New York police officer critically wounded in hatchet attack,0.0,validation
+"In Kentucky, Democratic Attorney General Ben Chandler faces U.S. Rep. Ernie Fletcher.","Kentucky: Republican Ernie Fletcher, a three-term House member, is battling Democratic state Attorney General Ben Chandler.",0.76,train
+8 arrested after deadly Bangladesh building collapse,Four arrested as Bangladesh building toll rises to 352,0.48,train
+Two people sit on a dock near the water.,Two people sit on the end of a dock in the middle of still water.,0.76,train
+A man is slicing a bun.,A man is slicing an onion.,0.48,train
+Barack Obama's bodyguards sent back to US after prostitution scandal,Barclays boss falls to rate fixing scandal,0.08,train
+Israel strikes Syria as tensions rise on weapons,Air strikes wound civilians in Syria's Deraa,0.36,train
+"Firstly, you should be aware that there are two different kinds of dashes: the en dash and the em dash.","Semicolon is used to join sentences that can stand alone, but are joined to emphasize their relationship.",0.12,validation
+"International weapons experts leave Syria, Obama to make statement","Weapons experts leave Syria, U.S. prepares attack",0.56,test
+US Senate votes to advance Iran nuclear review bill,US scientists praise Iran nuclear deal,0.2,test
+'Desperate Housewives' Actress Kathryn Joosten Dies,'Housewives' actress Kathryn Joosten dies at 72,0.76,validation
+A backpack standing beside a train.,A social gathering of people in a restaurant.,0.0,validation
+"At Tuesday's arraignment hearing, Marsh pleaded not guilty to 122 counts of burial service fraud and 47 counts of making false statements.",At the hearing he pleaded not guilty to the burial service fraud and false statements charges.,0.6,train
+The girl flew her kite while she ran up a hill.,A girl loses her kite.,0.45,train
+A man is driving a car.,A man drives a car.,0.97,train
+A man in white with a wine bottle and a woman in a red turtleneck with a white vest.,A man and woman posing on a field with a bottle of wine.,0.6,train
+Russians rally against Putin's rule,Tens of thousands rally against Putin's rule (AP),0.68,train
+A small dog is chasing a yoga ball.,A dog is chasing a ball.,0.8,train
+Cracklin' Rosie by Neil Diamond We are all vessels filled with many wonders.,Jingle Bell Rock by Bobby Helm We are all vessels filled with many wonders.,0.32,train
+"Also in Mosul, rebel gunmen on Friday assassinated a Sunni Muslim tribal leader who backed the coalition.","Near a mosque in the northern town of Mosul, rebel gunmen also assassinated a Sunni Muslim tribal leader who backed the coalition.",0.92,validation
+The man is slicing a fish open.,A man is slicing a potato.,0.44,train
+reports state that the syrian government was concealing a nuclear facility at the attacked site. ,u.n. experts have begun analyzing reports that state the syrian government was concealing a nuclear facility at the attacked site.,0.84,train
+"The blue-chip Dow Jones industrial average .DJI climbed 164 points, or 1.91 percent, to 8,765.38, brushing its highest levels since mid-January.","The blue-chip Dow Jones industrial average .DJI tacked on 97 points, or 1.14 percent, to 8,699.",0.6,validation
+"Japan starts hearing on sales tax, ex-bank deputy urges gradual rise",Japan starts hearings on proposed tax hike,0.72,train
+Hong Kong stocks close down 0.28%,Hong Kong stocks open 0.62 pct higher,0.32,train
+"MEN who drink tea, particularly green tea, can greatly reduce their risk of prostate cancer, a landmark WA study has found.","DRINKING green tea can dramatically reduce the risk of men contracting prostate cancer, a study by Australian researchers has discovered.",0.85,train
+A woman is dancing by a fire.,A man ties a noose.,0.0,train
+Childcare costs rise by nearly 6%,"Childcare 'costing £15,000 a year'",0.6,train
+"The hearing occurred a day after the Pentagon for the first time singled out an officer, Dallager, for not addressing the scandal.",The hearing came one day after the Pentagon for the first time singled out an officer - Dallager - for failing to address the scandal.,1.0,train
+Suicide bomber kills 13 at restaurant in central Somalia,Suicide bomber kills at least 4 in Kabul,0.36,train
+"So in his State of the Union address in January, Bush declared that the British government ""has learned that Saddam Hussein recently sought significant quantities of uranium from Africa.""","In his Jan. 28 State of the Union message, Bush said, ""The British government has learned that Saddam Hussein recently sought significant quantities of uranium from Africa.""",0.8,test
+The woman is cutting cooked octopus.,A woman is chopping octopus.,0.76,train
+a woman at a dinner table writing on her notebook.,Woman at table busy with something.,0.68,train
+OPEC producers at a meeting on Wednesday are set to pressure independent oil exporters to contribute to the cartel's next supply cut to allow for the return of Iraqi oil.,OPEC this week is set to pressure independent exporters to back the cartel's next supply cut to prevent the resumption of Iraqi exports undercutting oil prices.,0.56,train
+The transaction will grant Handspring stockholders 0.09 of a share of Palm--and no shares of PalmSource--for each share of Handspring common stock.,"Under the proposed terms of the transaction, and following the spinoff of PalmSource, Palm will exchange 0.09 shares for each share of Handspring.",0.75,test
+HRW: Jordan turning away Palestinian refugees from Syria,Report: Jordan biased over Palestinians from Syria,0.44,test
+"Canadian freight train blast death toll hits three, to rise",Canadian government 'monitoring' train blast situation,0.44,train
+A pair of young boys in t-shirts are hiding in the woods with one looking aghast.,Two smiling little girls playing in a fountain with other people.,0.0,validation
+A person is whisking eggs in a bowl.,A woman is beating two eggs in a bowl using a wire whisk.,0.76,validation
+In some nowadays Indo-European languages you can still see rests of base-20 numeral systems.,"Modern Englishes, and many other well-known languages, use base 10 (ie decimal) systems of numerals.",0.44,validation
+A man is swimming.,A woman is slicing meat.,0.0,train
+This is a rear view of a Chevrolet sports car.,The rear view of a red Chevrolet concept car.,0.72,train
+The man is standing on the shore hitting a ball with a paddle.,Two teenage girls are standing on beside the beach listening to ipods.,0.16,train
+China to resume US investment talks,China and Taiwan hold historic talks,0.16,validation
+A man is standing on top of a rock or mountain watching the sun set.,A man standing in the mountains watching a sunset.,0.96,train
+a red and white race car racing on a dirt racetrack.,A person is riding a dirt bike in a race on a dirt track.,0.28,train
+Ankeet Chavan granted conditional bail for marriage,Ankeet Chavan granted bail to get married,0.88,test
+A small white dog and large brown dog play on the grass.,A small light tan dog is running past a large brown dog standing in the grass.,0.68,train
+The Bush administration blames Hussein loyalists and foreign Muslim militants who have entered Iraq to fight U.S. troops for the wave of bombings and guerrilla attacks.,The Bush administration blames the wave of bombings and guerrilla attacks on Saddam loyalists and foreign Muslim militants who have entered Iraq to fight U.S. troops.,1.0,test
+"Iran, powers set for high-stakes nuclear talks","U.S., Iran prepare for Istanbul nuclear talks",0.64,test
+Mauritanian president shot by army unit,Mauritanian president shot at,0.76,train
+A woman is writing.,A woman is swimming.,0.1,train
+Someone is folding a piece of paper.,A person is slicing a small pieces of ginger.,0.05,test
+A brown dog chews on an orange ball.,A dog has an orange ball in its mouth.,0.8,train
+Two boys sit facing one another at a table and one points at the other.,Two people sit facing each other at a table as one points at the other.,0.88,validation
+Some of what you can do:,Not much you can do besides:,0.2,test
+People rock jumping into water while people fish in the background.,Two people watching the water.,0.44,validation
+A grey and white tabby cat is sleeping on purple fabric.,Black and white cat sleeping on a brown tarp.,0.48,train
+The man has a orange shirt.,The woman has a orange shirt.,0.68,test
+You wanna know what I find curious?,That's what I find curious.,0.56,train
+6.1-magnitude quake strikes Indonesia,"6.1-magnitude quake hits Papua, Indonesia -- USGS",0.84,train
+A man is peeling a potato.,A man is slicing a potato.,0.52,test
+The gate is blue.,The gate is yellow.,0.32,validation
+Most taxpayers will get surprise tax cuts of between $4 and $11 a week from July 1.,Australia's 9 million income taxpayers received surprise tax cuts of between $3 and $11 a week from Treasurer Peter Costello last night.,0.65,train
+"Yes, I can tell you from personal experience that they certainly did whistle.",It is true that bombs in World War II would make a whistling sound as they fell.,0.56,validation
+A child in a red shirt is using a black wake board to splash over a beach wave.,A man in a rowboat is rowing across blue water.,0.2,train
+Teenager and father killed in crash,Three killed in horror crash are named,0.32,train
+Pro-Palestinian Activists March to UN Headquarters,Pro-Palestinian activists prepare flotilla to break Gaza blockade,0.4,train
+Black train on train tracks.,A train on the train tracks.,0.82,train
+Man with knife arrested at entrance to Buckingham Palace,Man Charged After Buckingham Palace Arrest,0.44,train
+A tan girl in a floral bikini is swimming in dark blue waters.,a little girl in a flowered bathingsuit runs through the sand at the beach,0.44,test
+"The first health-care worker in the country to die of SARS was a Filipina-Canadian who contracted the disease at North York General Hospital, the site of the second outbreak.","Emile Laroza, 51, contracted SARS while working as a nurse at North York General Hospital, the epicentre of the second SARS outbreak.",0.65,validation
+A cat swings on a ceiling fan.,A cat is spun around by a ceiling fan.,0.84,train
+I think he'd be better for American business interests overall.,Would he be better for American society?,0.32,train
+"Ms. Cripps-Prawak left last Friday, two days after the department introduced a plan to distribute medical marijuana through doctors' offices.","The director of the Office of Medical Access, Cindy Cripps-Prawak, left her job after the department introduced a plan to distribute marijuana through doctors' offices.",0.85,train
+two motorbikes on a dirt track.,Two dirt bikers riding over dirt hill.,0.72,train
+The woman is slicing fish cake.,The woman is riding a horse.,0.16,train
+"IDEC shareholders would own 50.5 percent of the stock of the combined company, and Biogen shareholders the remaining 49.5 percent.",The companies said Idec holders would own about 50.5 percent of the stock of the combined company.,0.6,test
+"The time was about 4 a.m. on March 18, just hours before the first pinpoint missiles rained down on the capital.","The seizure occurred at 4am on March 18, just hours before the first American air assault.",0.6,validation
+"In April, it had forecast operating earnings in the range of 60 to 80 cents a share.",Kodak expects earnings of 5 cents to 25 cents a share in the quarter.,0.2,train
+russia and nato member countries will hold meetings this fall on the conventional forces in europe treaty (cfe). ,russian parliament voted unanimously to suspend russia's participation in the conventional forces in europe (cfe) treaty.,0.28,train
+I was in a similar situation.,I am in a similar situation.,0.8,test
+Squyres is principal investigator for the Athena payload - a collection of science instruments carted by each rover.,"Steve Squyres, a Cornell University scientist, is principal investigator for the missions' science instruments.",0.84,train
+Burundi police fire tear gas at protesters,Montenegrin police fire teargas to disperse opposition,0.2,train
+A puppy is trying to come out from the sink.,The puppy tried to get out of the tub.,0.6,validation
+"The benchmark 10-year note US10YT=RR lost 11/32 in price, taking its yield to 3.21 percent from 3.17 percent late on Monday.","Further out the curve, the benchmark 10-year note US10YT=RR shed 18/32 in price, taking its yield to 3.24 percent from 3.17 percent.",0.44,train
+Obama backs Philippines over South China Sea,Obama says clear rules needed to calm South China Sea,0.48,train
+myanmar is a military state. ,myanmar has a military junta.,0.6,train
+Indian finance minister quits to run for president,Julian Assange Plans to Run for Australian Senate,0.04,train
+A man is dancing on the ceiling of a room.,A man is dancing upside-down on the ceiling.,0.92,train
+Cyclone leaves trail of destruction in India,Cyclone Phailin evacuation kept Indian villagers alive,0.48,train
+2 Traffic Accidents Leave 47 Dead in China,3 traffic accidents leave 56 dead in China,0.48,train
+A small black dog is in the grass.,A black dog is running in the grass.,0.72,train
+Ankeet Chavan granted conditional bail for marriage,Ankeet Chavan granted bail to get married,1.0,train
+"""We condemn and denounce the Governing Council, which is headed by the United States,"" Moqtada al-Sadr said.","""We condemn the Governing Council headed by the United States,"" Sadr said in a fiery sermon at Koufa mosque near Najaf.",0.67,train
+"A wet, blond dog carries a stick on the shore.","The wet, brown dog has a stick in his mouth and is running in the sand next to the water.",0.72,test
+"Margaret Thatcher, former U.K. PM, dead at 87",Margaret Thatcher dies at 87,0.76,validation
+A woman is opening a soda and drinking it.,A woman is riding on an elephant.,0.12,train
+A man is playing the guitar.,A man plays an acoustic guitar.,0.75,train
+"Syrian forces bombard Homs, Russia warns of civil war","Syrian forces bombard Homs, Lavrov arrives for talks",0.52,train
+Singapore stocks close 0.4% higher,Indian stocks open higher,0.36,train
+6 NATO troops killed in Afghanistan IED attack,6 NATO troops killed in Afghanistan,0.76,train
+A man is mowing grass.,A guy is mowing the lawn.,0.96,train
+China treasury bond futures open higher Tuesday,China treasury bond futures close mixed Wednesday,0.2,train
+James Murdoch quits BSkyB,James Murdoch quits role at BSkyB,0.84,train
+A man is smoking.,A man is mixing.,0.04,train
+"That compares with a profit of $1 million, or breakeven, on $1.39 billion in revenue during the same period last year.","Total revenue for the second quarter was $1.48 billion, up 7% from $1.39 billion in the same period last year.",0.3,test
+"Heavy smog hits north China city, flights cancelled","Heavy Smog Hits North China City, Flights Canceled",1.0,train
+Israelis and Palestinians aim to negotiate a 'final' peace deal after positive talks,Israeli army kills 3 Palestinian militants in West Bank clashes,0.32,validation
+"Gunmen kill one soldier, injure two others in Pakistan",Gunmen kill 6 polio workers in Pakistan,0.4,train
+Syria’s chemical weapons could end up at sea,US to destroy Syria chemical weapon stockpile at sea,0.48,train
+The man is eating pizza.,A man is eating a slice of pizza.,0.96,train
+Mexico swears in president amid violent protests,Former New Mexico Gov. Richardson pressing North Korean test ban,0.0,train
+Former Nazi death camp guard Demjanjuk dead at 91,"John Demjanjuk, convicted Nazi death camp guard, dies aged 91",0.92,train
+But do you actually believe there was an iceberg in those waters?,I don't believe there was any iceberg at all anywhere near the Titanic.,0.56,train
+The black and white dog has its mouth wide open.,A black and white dog jumps in the snow.,0.36,test
+Bombing Aimed at Hezbollah Hits Southern Beirut,Explosion Hits Hezbollah Area South of Beirut,0.84,train
+"The broader Standard & Poor's 500 Index <.SPX> was 0.46 points lower, or 0.05 percent, at 997.02.","The technology-laced Nasdaq Composite Index .IXIC was up 7.42 points, or 0.45 percent, at 1,653.44.",0.18,train
+A man is dancing on the road.,A man is dancing.,0.65,train
+The department ordered an 18.2 percent reduction for Allstate Texas Lloyds and a 12 percent reduction for State Farm Lloyds.,"The department ordered a 12 percent reduction for State Farm Lloyds, the state's largest insurer, and an 18.2 percent reduction for Allstate Texas Lloyds, the third-largest.",0.72,train
+Its shares jumped to $54.50 in pre-open trading from $50.90 at Wednesday's close.,"Shares jumped almost 7 percent in pre-open trading, rising to $18.26 from $17.05 at Tuesday's close.",0.5,train
+A dog sniffing the bottom of a door.,A black and white dog sniffing at a closed door.,0.76,test
+Shiites make up 20 percent of the country's population.,"Sunnis make up 77 percent of Pakistan's population, Shiites 20 percent.",0.6,train
+"The lawsuit names Shelley, a Democrat, and registrars in Los Angeles, Orange and San Diego counties.","The lawsuit named Secretary of State Kevin Shelley, a Democrat, and the registrars of voters in Los Angeles, Orange and San Diego counties.",0.84,train
+"After 26 hours of surgery and a year of anticipation, the boys were separated Sunday at Children's Medical Center of Dallas.","Two-year-old Egyptian twin boys, born with their heads conjoined, have been separated after 26 hours of surgery at the Children's Medical Centre in Dallas.",0.64,train
+Bangladesh factory owners arrested as death toll nears 350,Bangladesh factory owners arrested,0.64,train
+Two women contestants are walking their dogs in a dog show.,Two women walk there dogs at a dog show.,0.96,train
+Brazil's 'pop-star priest' gets mammoth new stage,Brazil's 'Pop-Star Priest' Gets Mammoth New Stage,1.0,train
+Coagulated egg proteins in combination with gluten give baked goods the supporting structure they need.,There are basically two types of cakes: butter and sponge (or Génoise).,0.2,validation
+A white cat standing on a carpet.,A sheep standing in a forest.,0.08,train
+Orange shares jumped as much as 15 percent.,France Telecom shares dropped 3.6 percent while Orange surged 13 percent.,0.4,validation
+Bond bulls would like the Fed to recognize that risks are biased toward economic weakness.,The Fed also said the risks to the economy were biased toward weakness.,0.52,train
+A woman equestrian riding a horse.,The woman is riding on the brown horse.,0.76,validation
+Not 'hiding the ball' on Russia: Obama,Obama says he's not 'hiding the ball' on Russia,0.88,test
+A guy and a girl are rock climbing with backpacks on.,Two boys are riding on a toy with a blonde girl running long side of them.,0.0,validation
+I've used Paint Shop Pro and DxO Optics Pro on Windows.,"In Linux I use Bibble, which is has some warts but which is the only serious option AFAICT.",0.16,validation
+A cat is playing.,A woman is playing flute.,0.05,train
+A little girl in an orange striped outfit is airborne whilst bouncing on a bed.,A dog in a red shirt is chasing a squirrel through the glass.,0.04,test
+"""Three Weeks in October"" goes on sale Monday, nearly a year after the Washington, D.C.-area sniper shootings started.","Moose's book goes on sale Monday, nearly a year after the sniper shootings started in the Washington area.",0.65,train
+"Stocks rise early after Greek deal, then flatten",Stocks edge higher after Greek debt deal,0.72,train
+Yemen: Fighting in north kills over 120,Janet Yellen: Five things you might not know,0.0,validation
+"Three dead, including gunman, in Maryland mall shooting",3 dead in Maryland mall shooting,0.84,train
+It depends on the dish and how amenable it is at the stage you make the mistake.,It depends on the sauce and the result you want.,0.4,test
+Two people are in bed.,Two boxers are in the ring.,0.0,test
+a boy plays with a noodle by the pool.,A boy plays with a foam noodle toy by a pool.,0.92,train
+China stocks close mixed Friday,Chinese stocks close higher midday Friday,0.52,train
+Sail boat sailing on the water.,Sail boat floating on the blue water.,0.84,train
+DPRK leader calls for better ties with S.Korea,North Korea urges foreigners to leave South Korea,0.08,validation
+A black and white cow standing in hay looks back at the camera.,There is a black and white sheep standing on the grass.,0.04,test
+A man is making a bed.,A woman is playing a guitar.,0.0,validation
+A dog with big ears is holding a small stick in it's mouth.,A puppy with big ears chewing on a stick.,0.76,train
+Red double decker bus driving down a street.,A red two story bus driving along the street.,0.76,validation
+Board Chancellor Robert Bennett declined to comment on personnel matters Tuesday.,"Mr. Mills declined to comment yesterday, saying that he never discussed personnel matters.",0.35,validation
+A black and white photo of a dilapidated wooden fence.,A black and white photo of an old wooden fence near a dirty street.,0.9,train
+US set for Obama inauguration,US House backs new sanctions before Iran inauguration,0.08,train
+"Graves reported from Albuquerque, Villafranca from Austin and Ratcliffe from Laredo.",Pete Slover reported from Laredo and Gromer Jeffers from Albuquerque.,0.25,test
+A girl in a pink shirt is sprawling her limbs out in midair.,A man dressed in a Santa suit is climbing up a large concrete building.,0.0,train
+I would say the best thing for me is to have a proper and consistent sleep schedule.,"There's also FreakyAlarm for iOS, which makes you solve simple logic/math problems before the alarm will turn off.",0.16,validation
+I agree with the other comments.,I agree with the previous comments.,1.0,test
+China stocks close higher after economic meeting,China stocks close higher on Wednesday,0.68,train
+I don't think it makes any tremendous difference.,I don't think it makes much difference.,0.8,test
+Two kids splashing in the water.,Two dogs play together on the bed.,0.0,train
+"A man and woman stand, smiling for camera.",A man and woman are posing for the camera.,0.84,train
+Are you driving one?,Are you driving a fucking Volt?,0.52,train
+"ArQule, Daiichi stop lung cancer trial, shares tank",ArQule stock plunges as lung cancer study shelved,0.68,train
+"Gilroy police and FBI agents described Gehring as cooperative, but said Saturday that he had revealed nothing about what had happened to the children.","Saturday, officials in California described Gehring as cooperative — but said he has revealed nothing about what has happened to the children.",0.76,train
+Someone is cleaning a animal.,A woman is cleaning a shrimp.,0.56,train
+The consensus estimate of analysts polled by Thomson First Call called for a profit of $1.70 per share.,"Analysts polled by Reuters Research, a unit of Reuters Group Plc, on average forecast profit of $1.69 per share.",0.5,test
+43 killed in bus crash,15 killed in crash in India,0.32,train
+"Annan urges end to Syria violence, minister defects",Annan urges end to Syrian violence,0.76,validation
+The woman picked up the kangaroo.,A woman is carrying a kangaroo.,0.7,train
+A white dog is playing with a ball on the beach.,A black and white dog is playing with a tan dog.,0.32,validation
+G7 'to intensify Russia sanctions',Ukraine Fears Russian Invasion,0.12,train
+But the prime minister told the BBC he wasn't bothered by polls and that he would continue to do what he believed to be right.,"He said he wasn't bothered by polls and that he would continue to do what he believed to be right, in both foreign and domestic policy.",0.68,train
+The man is playing the drums.,A man pours cleaner in his sink.,0.0,train
+A man is playing two pianos.,A cat is playing a piano.,0.32,train
+A person is scaling a rock wall.,A person and a horse are above a fence.,0.04,validation
+A man is jumping a wall.,A man jumps onto a short wall.,0.64,train
+Two girls are playing Doctor inside their house.,The two girls are walking with their father.,0.16,validation
+A woman is playing an electric guitar.,A man is playing an acoustic guitar.,0.48,test
+Mann's work was all about math.,Mann's work and the HS was all about Tree rings.,0.32,train
+Libya abruptly closes its borders with four countries,"Libya closes borders, declares martial law in south",0.68,train
+Two French journalists killed in Mali,France confirms two French journalists killed in Mali,1.0,train
+"The market's broader gauges also posted big gains, having climbed higher for four consecutive weeks.","The broader market also retreated, having climbed higher for four consecutive weeks.",0.72,train
+Red and white bus driving down road.,A bus drives down a busy road.,0.72,test
+"""We do not want to stand by and let a credit card lynching take place,"" declared Rep. Major Owens (D-Brooklyn).","""We don't want to stand by and see a credit card lynching take place,"" he said.",0.7,train
+"Boeing airliner crashes in Russia, 50 killed","Boeing airliner crashes in Russian city of Kazan, 50 killed",0.76,train
+Syrian forces storm central town,"Syrian forces bombard Homs, Russia warns of civil war",0.5,train
+I have the same thing.,I have had the same problem.,0.8,test
+The man is riding a horse.,A man is riding on a horse.,1.0,train
+photo of a television screen showing a movie.,The wall-mounted flat-screen TV is showing a movie.,0.64,train
+A man and a woman looking at the camera.,A man and a woman laughing.,0.47,train
+i don't want a president who 'cares'.,i don't want a president who is charasmatic.,0.2,train
+Italian pilgrims die in bus plunge,Passengers dead in Italy bus plunge,0.76,train
+Playing doctor is something all kids want to try at some point.,I have been in a simular situation with my daughter and a female friend when they were 5 and 4.,0.36,validation
+The difficulty arises not from the various linguistic properties of the language pair as many here suggest.,It depends on generally syntactic structure of two languages and -yes- some pragmatic issues.,0.36,validation
+A woman holding a small baby.,A smiling woman holding a small baby.,0.8,train
+Three freed in centre abuse probe,Three storey building collapses in Ebute Meta,0.0,train
+A man is slicing open a fish.,A man is cutting up a fish.,0.88,test
+The brown dog is running along a grassy pathway.,A brown dog is running along a grassy stretch divided by strings.,0.68,train
+A little girl and boy are reading books.,An older child is playing with a doll while gazing out the window.,0.04,validation
+A woman is frying something in the pan.,A man is playing his guitar.,0.0,train
+Syria rebels attack Lebanese post near border: army,Turkish army stages tank exercises near Syria border,0.16,train
+there is much concern over the drug. ,there is much work to be done.,0.08,train
+A woman is sitting at a desk.,A woman is riding a donkey.,0.08,train
+We all believe that we are getting what we expect.,"Most times, % of the time, we are getting what we expect.",0.76,train
+A lone cow sits in the cold of the yard.,a black and white cow standing in the field.,0.36,train
+Suicide Bomber Kills 6 in Afghan Capital,Suicide bomber kills 37 at mosque in Afghanistan,0.4,test
+CIA chief visits Israel for Syria talks,CIA chief in Israel to discuss situation in Syria,1.0,test
+The problem is simpler than that.,The problem is simple.,0.76,train
+"As an complement to the other answers, let me address the question of why planets tend towards tidal locking.",The other answers here are fantastic at explaining in a technical sense.,0.08,validation
+A man is playing on a guitar and singing.,A woman is playing an acoustic guitar and singing.,0.44,train
+A boy rode his bike on top of a metal fence.,A BMX biker rides along the top of a fence.,0.6,train
+"Cisco executives said they were encouraged by $1.3 billion in cash flow and the increase in net income, but hoped for a rebound.","Cisco executives were encouraged by $1.3 billion in cash flow and the increase in net income, but said they remained ``cautiously optimistic'' about a rebound.",0.92,train
+Deadly Blast Rocks Coal Mine in East Ukraine,"12 Dead, Despite Cease-fire in East Ukraine",0.4,train
+"In an E-mail statement to the Knoxville News Sentinel, Shumaker said, ''I am not giving any consideration to resignation.","I am not giving any consideration to resignation,"" Shumaker said in a statement.",0.8,train
+He's not wealthy because he's successful.,Why hate people because they are successful?,0.16,train
+"Mandela hospitalized, responding to treatment",Mandela hospitalised after he stops talking,0.68,train
+"Syria regime claims evacuation of 5,000 near Damascus",Syria army continues mop-up operations near Damascus,0.32,test
+"The tech-loaded Nasdaq composite rose 20.96 points to 1595.91, ending at its highest level for 12 months.","The technology-laced Nasdaq Composite Index <.IXIC> climbed 19.11 points, or 1.2 percent, to 1,615.02.",0.48,train
+"What the Papers Say, Nov. 20, 2013","What the Papers Say, Oct. 10, 2013",0.56,train
+People are playing baseball.,The cricket player hit the ball.,0.1,validation
+The seagull is floating on the water.,A little bird floating in the water.,0.72,train
+"Smith said simply ""Oh, my God,"" in the seconds afterward, according to Weinshall.","In the seconds after the crash, she added, Captain Smith said simply, ""Oh my God.""",0.75,train
+A black dog stands next to materials at a construction site.,A black dog stands in the middle of a construction site.,0.8,test
+"From Florida to Alaska, thousands of revelers vowed to push for more legal rights, including same-sex marriages.","Thousands of revellers, celebrating the decision, vowed to push for more legal rights, including same-sex marriages.",0.84,train
+"The report forecasts there will be 71,079 hot spots worldwide this year, up from just 14,752 in 2002 and 1,214 in 2001.","The report also claims that there will be up to 9.3 million visitors to hot spots this year, up again from the meagre 2.5 million in 2002.",0.35,train
+Death toll 'rises to 17' after typhoon strikes Japan,Death Toll Rises to 84 in Pakistan Floods,0.24,test
+Syrian forces overrun rebel stronghold,Syria army takes northern rebel stronghold,0.8,test
+The best thing you can do is to know your stuff.,"My recommendation is not to say anything, and do the best you can.",0.0,test
+The bird ate the food in the tree from a bowl.,A bird is eating from a bowl.,0.65,train
+A group of young ballerinas are in a dance studio.,A group of young ladies in bikinis.,0.28,train
+A man riding on the back of an orange SUV.,an African man hanging onto the back of a very full yellow van.,0.36,test
+There is no freedom of religion.,There is no freedom of speech.,0.24,train
+Group of people sitting at table with drinks.,four people sitting at a table.,0.6,train
+a woman with a big necklace.,A young woman with a black top and a necklace.,0.68,train
+Two women posing with a baby.,Two smiling women holding a baby.,0.8,validation
+A young boy is standing on a gray tiled area.,A young boy is practicing his karate in a gym.,0.2,train
+That is not direct responsibilty to the constituents.,Aye but they ARE responsible to their constituents.,0.52,train
+A red moped parked on a sidewalk in front of graffiti.,The red scooter is sitting on the street in front of the building.,0.72,train
+withdrawal from the treaty would allow russia to bolster forces near russian borders. ,withdrawal from the conventional forces in europe treaty would allow russia to bolster forces near russian borders.,0.68,train
+The child is the woman's kid.,There is a boy and a girl.,0.16,validation
+"Problem is, the system doesn't account for people who could care less about money, or title.",The Joker doesn't care about money.,0.2,test
+A woman is slicing a meat.,A woman is singing on stage.,0.05,validation
+"Byrd, speaking from the Senate floor, said he questioned ""the motives of a deskbound president who assumes the garb of a warrior for purposes of a speech.""","""But I do question the motives of a desk-bound president who assumes the garb of a warrior for the purposes of a speech.""",0.68,train
+At least 11 killed in India building collapse,At Least 66 Killed in Bomb Blasts in Iraq,0.12,train
+Syrian forces launch new attacks,Syria forces launch Aleppo attack,0.68,train
+He later learned that the incident was caused by the Concorde's sonic boom.,He later found out the alarming incident had been caused by Concorde's powerful sonic boom.,1.0,validation
+Obama to meet with China‚Äôs Xi in California June 7-8,Obama to meet Ukrainian prime minister at White House,0.44,validation
+Six Australians killed in Laos plane crash,Dozens killed in Laos plane crash,0.6,train
+A cheetah is running behind its prey.,A cheetah chases prey on across a field.,0.88,test
+"That compared with a year-earlier profit of $102 million, or 13 cents a share.","That was more than double the $102 million, or 13 cents a share, for the year-earlier quarter.",0.64,test
+A woman is tapping her fingers on a table.,A woman is tapping her fingers.,0.8,train
+The dog could not figure out how to get a stick out the doggy door.,A dog is trying to get through his dog door.,0.55,validation
+The rollerblades are moving.,Two vehicles are going towards the camera.,0.16,validation
+A woman is peeling a potato.,A man is slicing potato.,0.48,train
+"In addition, the Justice Department said that the FBI has conducted ''fewer than 10'' investigations involving visits to mosques.","In addition, ""fewer than 10"" FBI offices have conducted investigations involving visits to Islamic mosques, the Justice Department said.",0.75,train
+"Brown and black dogs on snow, showing teeth and barking at each other.",A black dog fighting with a brown dog in the snow.,0.68,test
+German parliament overwhelmingly backs Greek rescue deal,German parliament endorses Greek bailout,0.88,train
+Thailand: Iranians planned to attack Israelis,Malaysia to extradite Iranian for attack on Israelis,0.2,train
+A man is taking some math classes.,A man is rinsing a steak.,0.0,train
+A hockey player looks intently downward.,A hockey player during a game.,0.4,validation
+"Dirt can mean pretty much anything, from good to poor quality soil.",Use coco peat - It's an organic soil derived from coconut husks for garden vegetables and plants which is Eco-friendly.,0.2,validation
+"""It was a final test before delivering the missile to the armed forces.",State radio said it was the last test before the missile was delivered to the armed forces.,0.8,train
+A woman posing in front of an apartment building in the snow.,White bus parked in grass in front of building.,0.0,train
+You have a problem.,This is a big problem.,0.8,test
+A small plane parked at an airfield with a cloudy sky overhead.,A small white plane parked in an airport on a cloudy day.,0.92,train
+You should put scientists on a pedestal.,Why do people like you put scientist on a pedestal?,0.68,train
+A young man is playing the piano.,A woman is peeling a prawn.,0.0,validation
+"It exploded in his hands, but the former Italian prime minister was unhurt.",The letter bomb sent to Prodi exploded in his hands but he was unhurt.,0.72,train
+"""Today, we are trying to convey this problem to Russian President Vladimir Putin and US President George W Bush.""","""Today, we are trying to convey this problem to Russian President Vladimir Putin (news - web sites) and President Bush (news - web sites).""",0.92,train
+"U.S. and European leaders pledged on Wednesday to work together to keep Iran from developing nuclear weapons, presenting a united front after months of bitter acrimony over Iraq.","Bush said U.S. and European Union leaders, at an annual Washington summit, agreed on the need to keep Iran from developing nuclear weapons.",0.64,train
+UK spends £3m on foreign prisons,US spends $50m on carp invasion,0.32,validation
+two girls holding up a scary movie flyer,Two girls holding sacks are standing in a field.,0.28,train
+Hamas Urges Hizbullah to Pull Fighters Out of Syria,Hamas calls on Hezbollah to pull forces out of Syria,1.0,train
+Country-music station KKCS has suspended two disc jockeys for playing songs by the Dixie Chicks in violation of a ban imposed after one group member criticized President George Bush.,"A radio station has suspended two disc jockeys for locking themselves in the studio and continuously playing Dixie Chicks songs, violating the station's two-month-old ban on the group's music.",0.65,train
+A woman is brushing some shrimp.,A woman brushes some shrimp.,1.0,train
+"Google CEO says Android important, not critical","Larry Page says Android important, not critical",0.8,train
+Chances are picking the seeds once it's gone to seed isn't going to actually encourage new growth.,The longer you can leave the seed-heads on the plant the better (IMHO).,0.32,validation
+Palestinian leadership condemn Israeli FM call to oust Abbas,Palestinian leadership backs Fatah-Hamas Doha deal,0.2,train
+"Newspeak, a ""deliberately impoverished"" language designed to prevent people from communicating and thinking about subversive ideas.",Every language is permeated by the cultural values in which it is immersed.,0.2,validation
+A girl bounces in a bounce house.,A girl dances like a man in costume,0.24,validation
+Yes a team can use the same player for both bowling and batting in a super over.,There's no rule that decides which players can be picked for bowling/batting in the Super Over.,0.84,validation
+This is a very unusual request.,This sounds a bit unusual.,0.6,test
+government spokesman maseko stated that if administrative papers are in order the government of south africa cannot intervene to prevent weapons from being transported through its territory to a neighboring landlocked country. ,spokesman themba maseko stated as long as administrative papers are in order south africa cannot intervene to prevent weapons being transported through south african territory to zimbabwe.,0.56,train
+A woman is exercising.,A man is dancing.,0.05,test
+AOL says to sell 800 patents to Microsoft for $1.0 bn,AOL to sell 800 patents to Microsoft for $1 billion,0.96,train
+Man standing in front of silver train.,Man standing in front of a silver rail car.,0.88,train
+The AFL-CIO is waiting until October to decide if it will endorse a candidate.,The AFL-CIO announced Wednesday that it will decide in October whether to endorse a candidate before the primaries.,0.8,test
+Pope canonizes 2 Palestinians,Sweden recognizes Palestinian state,0.0,test
+"WHO spokeswoman Maria Cheng agreed, saying: ""It looks very much like an isolated event.""","""It looks very much like an isolated event,"" World Health Organization spokeswoman Maria Cheng said.",0.92,train
+"Under NASD regulations, Mr. Young can file a response and request a hearing before an NASD panel.","The analyst, already let go by Merrill, can request a hearing before a NASD panel.",0.6,train
+A black and a yellow dog,A black dog and a brown-and-white dog play in a field.,0.44,train
+At least two killed in southern Egypt clash,At least 18 killed in North Caucasus train station blast,0.08,train
+NYPD Twitter Outreach Backfires Badly,NYPD's twitter campaign backfires,0.96,train
+Blast on Indian train kills one,State: No funds for yeshiva that incites violence,0.0,validation
+A woman posing in front of an apartment building in the snow.,A woman stands in front of a building in the snow.,0.88,train
